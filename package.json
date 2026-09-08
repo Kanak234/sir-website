@@ -1,0 +1,18 @@
+{
+  "name": "sir-website",
+  "version": "1.0.0",
+  "description": "Ranjan Coding Classes official responsive web platform",
+  "main": "ranjan-coding-classes/ranjan-coding-classes/index.html",
+  "type": "module",
+  "scripts": {
+    "lint": "node --check ranjan-coding-classes/ranjan-coding-classes/js/main.js ranjan-coding-classes/ranjan-coding-classes/script.js",
+    "test": "node --test tests/validate_site.test.js"
+  },
+  "keywords": [
+    "education",
+    "coding-classes",
+    "web"
+  ],
+  "author": "Kanak234",
+  "license": "MIT"
+}
