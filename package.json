@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "lint": "node --check ranjan-coding-classes/ranjan-coding-classes/js/main.js ranjan-coding-classes/ranjan-coding-classes/script.js",
-    "test": "node --test tests/validate_site.test.js"
+    "test": "node --test tests/validate_site.test.js",
+    "build": "node -e \"const fs=require('fs'); fs.rmSync('dist', {recursive:true, force:true}); fs.mkdirSync('dist', {recursive:true}); fs.cpSync('ranjan-coding-classes/ranjan-coding-classes', 'dist', {recursive:true}); fs.copyFileSync('index.html', 'dist/index.html'); console.log('Build succeeded');\""
   },
   "keywords": [
     "education",
